@@ -1,0 +1,6 @@
+studentId,firstName,lastName,email,phone,course,semester,year,subjects
+STU500,Alice,Johnson,alice.johnson@finaltest.com,+5555555000,Computer Science,1,1,"Mathematics,Programming"
+STU501,Bob,Williams,bob.williams@finaltest.com,+5555555001,Computer Science,1,1,"Mathematics,Programming"
+STU502,Charlie,Brown,charlie.brown@finaltest.com,+5555555002,Electrical Engineering,2,1,"Physics,Mathematics"
+STU503,Diana,Davis,diana.davis@finaltest.com,+5555555003,Mechanical Engineering,1,1,"Physics,Mathematics"
+STU504,Edward,Miller,edward.miller@finaltest.com,+5555555004,Computer Science,2,1,"Data Structures,Algorithms"

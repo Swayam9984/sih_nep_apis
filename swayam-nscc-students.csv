@@ -1,0 +1,11 @@
+studentId,firstName,lastName,email,phone,course,semester,year,subjects
+NSCC001,Swamy,Kumar,swamy.kumar@nscc.edu,+919876543210,Computer Science,3,2,"Data Structures,Algorithms,Database Systems"
+NSCC002,Priya,Sharma,priya.sharma@nscc.edu,+919876543211,Computer Science,3,2,"Web Development,Mobile Apps,UI/UX"
+NSCC003,Rajesh,Patel,rajesh.patel@nscc.edu,+919876543212,Information Technology,2,1,"Programming,Networking,Cybersecurity"
+NSCC004,Anita,Singh,anita.singh@nscc.edu,+919876543213,Electronics,4,2,"Digital Circuits,Microcontrollers,Embedded Systems"
+NSCC005,Vikram,Gupta,vikram.gupta@nscc.edu,+919876543214,Mechanical,3,2,"Thermodynamics,Machine Design,Manufacturing"
+NSCC006,Sneha,Reddy,sneha.reddy@nscc.edu,+919876543215,Computer Science,1,1,"Mathematics,Programming,Physics"
+NSCC007,Arjun,Joshi,arjun.joshi@nscc.edu,+919876543216,Information Technology,2,1,"Database Management,Software Engineering,Project Management"
+NSCC008,Kavya,Nair,kavya.nair@nscc.edu,+919876543217,Electronics,4,2,"Signal Processing,Communication Systems,Antenna Design"
+NSCC009,Rohit,Mehta,rohit.mehta@nscc.edu,+919876543218,Mechanical,3,2,"Fluid Mechanics,Heat Transfer,Design Analysis"
+NSCC010,Deepika,Shah,deepika.shah@nscc.edu,+919876543219,Computer Science,1,1,"Mathematics,Programming,Data Science"
