@@ -9,3 +9,4 @@ FAC007,Dr. Maria,Garcia,maria.garcia@university.edu,+1234567896,Information Tech
 FAC008,Prof. Robert,Martinez,robert.martinez@university.edu,+1234567897,Electronics,Associate Professor,"Signal Processing,Communication Systems,Antenna Design",35,"[{\"day\":\"Monday\",\"startTime\":\"09:00\",\"endTime\":\"15:00\"},{\"day\":\"Wednesday\",\"startTime\":\"10:00\",\"endTime\":\"16:00\"}]"
 FAC009,Dr. Jennifer,Anderson,jennifer.anderson@university.edu,+1234567898,Mechanical,Professor,"Fluid Mechanics,Heat Transfer,Design Analysis",40,"[{\"day\":\"Tuesday\",\"startTime\":\"08:00\",\"endTime\":\"16:00\"},{\"day\":\"Thursday\",\"startTime\":\"09:00\",\"endTime\":\"17:00\"}]"
 FAC010,Prof. Christopher,Thomas,christopher.thomas@university.edu,+1234567899,Computer Science,Associate Professor,"Mathematics,Programming,Data Science",35,"[{\"day\":\"Monday\",\"startTime\":\"09:00\",\"endTime\":\"15:00\"},{\"day\":\"Friday\",\"startTime\":\"10:00\",\"endTime\":\"16:00\"}]"
+

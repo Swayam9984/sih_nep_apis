@@ -110,3 +110,4 @@ mongodb+srv://sih_nep:sihnep@cluster0.3qdkhrp.mongodb.net/
 - Use environment variables for sensitive data
 - Consider using MongoDB Atlas connection string with proper authentication
 - Regularly rotate database passwords
+

@@ -537,3 +537,4 @@ function generateRecommendations(result: any): string[] {
 
   return recommendations;
 }
+

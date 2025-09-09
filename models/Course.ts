@@ -81,3 +81,4 @@ const CourseSchema = new Schema<ICourse>({
 });
 
 export default mongoose.models.Course || mongoose.model<ICourse>('Course', CourseSchema);
+

@@ -257,3 +257,4 @@ module.exports = {
   storeRoomData,
   queryData
 };
+

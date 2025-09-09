@@ -34,3 +34,4 @@ try {
   console.log('\n📝 Please create .env.local manually with the following content:');
   console.log(envContent);
 }
+

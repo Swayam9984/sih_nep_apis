@@ -136,3 +136,4 @@ const TimetableSchema = new Schema<ITimetable>({
 });
 
 export default mongoose.models.Timetable || mongoose.model<ITimetable>('Timetable', TimetableSchema);
+

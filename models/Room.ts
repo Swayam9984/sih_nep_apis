@@ -58,3 +58,4 @@ const RoomSchema = new Schema<IRoom>({
 });
 
 export default mongoose.models.Room || mongoose.model<IRoom>('Room', RoomSchema);
+

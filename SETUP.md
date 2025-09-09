@@ -123,3 +123,4 @@ After setup, you should see:
 ---
 
 **Need help?** The system now has fallback configurations, so it should work even without perfect environment setup! 🚀
+

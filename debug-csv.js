@@ -68,3 +68,4 @@ if (process.argv[2]) {
   console.log('Usage: node debug-csv.js <csv-file-path>');
   console.log('Example: node debug-csv.js sample-students.csv');
 }
+
